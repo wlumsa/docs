@@ -29,14 +29,21 @@
               "codebase-map",
               "domains",
               "infrastructure",
-              "development"
+              "development",
+              "env-vars",
+              "content-model",
+              "deployment",
+              "migrations",
+              "contributing"
             ]
           },
           {
             "group": "Operations",
             "pages": [
               "operations",
-              "troubleshooting"
+              "troubleshooting",
+              "content-editors",
+              "access"
             ]
           }
         ]
